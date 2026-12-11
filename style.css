@@ -1,0 +1,286 @@
+/* General Style */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3eafa;
+    color: #352542;
+    min-height: 100vh;
+    transition: background-color 0.5s ease;
+}
+
+/* Main Container */
+
+.container {
+    width: 90%;
+    max-width: 750px;
+    margin: 40px auto;
+}
+
+/* Header */
+
+header {
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    background: linear-gradient(135deg, #8054a8, #a77ac7);
+    color: white;
+    padding: 35px 15px;
+    border-radius: 20px;
+    margin-bottom: 25px;
+    box-shadow: 0 8px 20px rgba(60, 30, 80, 0.15);
+}
+
+header h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 14px;
+    color: #f1e7fa;
+}
+
+.decoration {
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: #ffd9e9;
+}
+
+.header-heart {
+    position: absolute;
+    right: 25px;
+    bottom: 10px;
+    font-size: 35px;
+    color: #ffd9e9;
+    opacity: 0.7;
+}
+
+/* Cards */
+
+.card {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(60, 30, 80, 0.08);
+    transition: 0.4s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(128, 84, 168, 0.15);
+}
+
+.card h2 {
+    margin-bottom: 12px;
+    color: #704493;
+}
+
+/* Small Hearts */
+
+.welcome-section h2::after {
+    content: " ♡";
+    color: #df8caf;
+}
+
+.counter-section h2::after {
+    content: " ✨";
+    color: #c49add;
+}
+
+.background-section h2::after {
+    content: " ♡";
+    color: #df8caf;
+}
+
+.card p {
+    margin-bottom: 15px;
+    color: #777080;
+}
+
+/* Welcome Section */
+
+.welcome-section {
+    border-top: 5px solid #d9b8ee;
+}
+
+#nameInput {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d8c8e4;
+    border-radius: 10px;
+    font-size: 15px;
+    margin-bottom: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+#nameInput:focus {
+    border-color: #8054a8;
+    box-shadow: 0 0 8px #e2c9f2;
+}
+
+/* Buttons */
+
+button {
+    border: none;
+    padding: 12px 25px;
+    border-radius: 10px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 12px rgba(128, 84, 168, 0.2);
+}
+
+#helloButton {
+    background-color: #8054a8;
+    color: white;
+    width: 50%;
+}
+
+/* Counter Section */
+
+.counter-section {
+    background-color: #eee5f8;
+    border-top: 5px solid #a783c5;
+}
+
+.counter-description {
+    font-size: 14px;
+}
+
+#counterValue {
+    font-size: 55px;
+    color: #704493;
+    margin: 15px 0;
+    transition: 0.3s ease;
+}
+
+.counter-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.secondary-button {
+    background-color: white;
+    color: #704493;
+    min-width: 65px;
+}
+
+.reset-button {
+    background-color: #d9b8ee;
+    color: #352542;
+}
+
+.primary-button {
+    background-color: #8054a8;
+    color: white;
+    min-width: 65px;
+}
+
+.cute-text {
+    font-size: 13px;
+    margin-top: 18px;
+    color: #a77ac7 !important;
+}
+
+/* Background Section */
+
+.background-section {
+    border-top: 5px solid #efc6dc;
+}
+
+.color-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.blue-button {
+    background-color: #c6e4f7;
+    color: #315b7a;
+    min-width: 90px;
+}
+
+.pink-button {
+    background-color: #f7d4e5;
+    color: #8c4566;
+    min-width: 90px;
+}
+
+.white-button {
+    background-color: #f4f1f5;
+    color: #352542;
+    min-width: 90px;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #704493;
+}
+
+footer p {
+    color: #8054a8;
+}
+
+.footer-hearts {
+    font-size: 22px;
+    color: #df8caf;
+    margin: 10px;
+}
+
+.footer-text {
+    font-size: 13px;
+    font-style: italic;
+    margin-top: 8px;
+}
+
+/* Mobile Design */
+
+@media (max-width: 500px) {
+
+    .container {
+        width: 94%;
+        margin: 20px auto;
+    }
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    .card {
+        padding: 20px 15px;
+    }
+
+    .card:hover {
+        transform: none;
+    }
+
+    #helloButton {
+        width: 100%;
+    }
+
+    .counter-buttons {
+        gap: 8px;
+    }
+
+    .color-buttons {
+        gap: 8px;
+    }
+}
